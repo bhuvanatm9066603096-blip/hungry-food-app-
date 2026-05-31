@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - HUNGRY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🍔 HUNGRY</div>
+        <div class="nav-items">
+            <a href="index.html">Home</a>
+            <a href="cart.html" class="cart-link">🛒 Cart (<span id="cart-count">0</span>)</a>
+        </div>
+    </nav>
+
+    <section class="categories">
+        <h2>Select Your Favorite Cuisine</h2>
+        <div class="category-buttons">
+            <button class="category-btn active" data-category="indian">🇮🇳 Indian</button>
+            <button class="category-btn" data-category="chinese">🇨🇳 Chinese</button>
+            <button class="category-btn" data-category="italian">🇮🇹 Italian</button>
+            <button class="category-btn" data-category="south-indian">🥘 South Indian</button>
+            <button class="category-btn" data-category="north-indian">🍖 North Indian</button>
+            <button class="category-btn" data-category="american">🇺🇸 American</button>
+        </div>
+    </section>
+
+    <section class="food-grid" id="food-grid">
+        <!-- Food items will be loaded here by JavaScript -->
+    </section>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
